@@ -574,6 +574,18 @@ Après chaque étape majeure, produire un résumé structuré :
   revérifier sur les communiqués officiels avant tout document remis à une
   administration.
 
+- **2026-12-11 — Documents de pilotage ajoutés, sur le modèle de LDS Connect** :
+  `docs/PLATEFORMES.md`, `docs/DEPLOIEMENT.md`, `docs/AUDIT.md` (état consolidé),
+  `docs/QUESTIONS_OUVERTES.md`, `docs/MODELE_ECONOMIQUE.md`, `docs/CALENDRIER_2027.md`
+  et des brouillons de pages légales (`docs/legal/`). Nouvelle grille tarifaire
+  retenue par le développeur : abonnement 2 à 5 M FCFA/an par administration,
+  intégration 800 000 FCFA, SMS 50 F payé par l'administration ; elle remplace celle
+  de `docs/PIVOT_SAAS_B2G.md` § 3. Trois points bloquants pour la mise en service
+  relevés en comparant avec l'audit de LDS Connect (non corrigés, documentation
+  seulement) : limite de débit par IP inopérante derrière un reverse proxy (uvicorn
+  sans `--proxy-headers`), pas de configuration Docker de production, `seed.py`
+  exécutable en production.
+
 ---
 
 ## Rappel final

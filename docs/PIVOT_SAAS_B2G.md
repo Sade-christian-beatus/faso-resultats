@@ -167,6 +167,10 @@ Deux options possibles, à choisir avec Sadé :
 
 ## 3. Impact sur le modèle économique
 
+> **2026-12-11 — Grille tarifaire remplacée** par `docs/MODELE_ECONOMIQUE.md` (abonnement
+> 2 à 5 M FCFA/an, intégration 800 000 FCFA). Les montants ci-dessous sont conservés pour
+> l'historique.
+
 ### Nouveau modèle de facturation
 
 Passage d'un modèle B2C flou à un modèle B2G structuré à trois piliers :

@@ -143,6 +143,10 @@ décision plus rapide, enjeu politique moindre, référence obtenue avant le BEP
 Inconvénient : moins de visibilité. Les deux démarches peuvent être menées en parallèle.
 
 ### 6.3 Modèle économique
+
+> 2026-12-11 : la grille de prix a changé (2 à 5 M FCFA/an). Voir
+> `docs/MODELE_ECONOMIQUE.md`, qui recalcule aussi le coût par candidat (§ 3).
+
 - Privilégier **l'abonnement payé par l'administration** (le SMS inclus ou refacturé à
   l'administration) plutôt que le SMS surtaxé payé par les familles : cohérent avec le
   discours officiel de gratuité et plus simple à défendre en audience.
