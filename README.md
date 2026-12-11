@@ -133,3 +133,19 @@ faso-resultats/
 ```
 
 Voir `docs/ARCHITECTURE.md` pour le détail technique.
+
+## Documentation
+
+| Document | Pour quoi |
+|---|---|
+| `docs/PLATEFORMES.md` | Qui utilise quoi (site, espace candidat, administration, mobile, API) |
+| `docs/GUIDE_LOCAL.md` | Lancer et exploiter la plateforme sur un poste |
+| `docs/DEPLOIEMENT.md` | Mise en production sur un serveur au Burkina |
+| `docs/AUDIT.md` | État consolidé des audits et points ouverts |
+| `docs/QUESTIONS_OUVERTES.md` | Décisions à trancher, avec la valeur provisoire |
+| `docs/MODELE_ECONOMIQUE.md` | Tarifs, revenus, coûts, projection |
+| `docs/CALENDRIER_2027.md` | Examens, concours et recrutements à venir |
+| `docs/ANALYSE_MARCHE.md` | Marché, concurrence, SWOT |
+| `docs/CIL.md`, `docs/CIL_PROFIL_CANDIDAT.md`, `docs/legal/` | Données personnelles et pages légales |
+| `docs/courriers/` | Modèles de courriers institutionnels |
+| `docs/ROADMAP.md` | Phases du projet |
